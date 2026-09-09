@@ -176,6 +176,14 @@ main.hero + .features{padding-top:8px}
   display:grid;place-items:center;margin-bottom:16px;
 }
 .f-icon svg{width:20px;height:20px}
+.f-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin:0 0 8px}
+.f-head h3{margin:0}
+.f-tag{
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;
+  padding:3px 8px;border-radius:999px;flex:none;white-space:nowrap;margin-top:2px;
+}
+.f-tag.live{color:var(--green);background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.3)}
+.f-tag.soon{color:var(--amber);background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.3)}
 .feature-card h3{font-family:var(--display);font-size:15.5px;margin:0 0 8px;letter-spacing:-.01em}
 .feature-card p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:0}
 
@@ -228,7 +236,7 @@ main.hero + .features{padding-top:8px}
 .why-item h3{font-family:var(--display);font-size:14.5px;margin:0 0 6px;letter-spacing:-.01em}
 .why-item p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:0}
 
-/* Final CTA */
+/* Final CTA (legacy — kept in case any view still references it) */
 .final-cta{padding:24px 0 72px}
 .fc-card{
   max-width:720px;margin:0 auto;text-align:center;background:var(--surface);
@@ -245,6 +253,37 @@ main.hero + .features{padding-top:8px}
 }
 .fc-card p{color:var(--ink-soft);font-size:14.5px;margin:0 0 26px}
 .fc-card .cta{justify-content:center}
+
+/* Beta signup */
+.beta{padding:24px 0 72px}
+.beta-card{
+  max-width:640px;margin:0 auto;text-align:center;background:var(--surface);
+  border:1px solid var(--line);border-radius:20px;padding:48px 40px;box-shadow:var(--shadow);
+  position:relative;overflow:hidden;
+}
+.beta-card::before{
+  content:"";position:absolute;inset:0;background:var(--grad-soft);opacity:.6;pointer-events:none;
+}
+.beta-card > *{position:relative}
+.beta-card h2{
+  font-family:var(--display);font-weight:800;letter-spacing:-.02em;
+  font-size:clamp(22px,3.2vw,28px);margin:0 0 10px;
+}
+.beta-card p.sub{color:var(--ink-soft);font-size:14.5px;margin:0 0 28px;line-height:1.6}
+.beta-form{text-align:left;display:flex;flex-direction:column;gap:14px;max-width:440px;margin:0 auto}
+.beta-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.beta-form .field{margin-bottom:0}
+.beta-form textarea{
+  width:100%;padding:11px 13px;border-radius:9px;border:1px solid var(--line);
+  background:var(--raised);color:var(--ink);font-family:var(--body);font-size:14px;
+  resize:vertical;min-height:70px;
+}
+.beta-form textarea:focus{outline:none;border-color:var(--violet)}
+.beta-count{font-family:var(--mono);font-size:11.5px;color:var(--ink-faint);margin:18px 0 0;text-align:center}
+.success-box{
+  background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.35);color:var(--green);
+  font-size:13.5px;padding:12px 14px;border-radius:9px;margin-bottom:18px;text-align:left;
+}
 
 /* Footer */
 footer.site{border-top:1px solid var(--line);padding:20px 0 26px;margin-top:auto}
@@ -314,6 +353,8 @@ main.dash{flex:1;padding:40px 0 60px}
   color:var(--amber);background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.3);
   padding:4px 9px;border-radius:999px;display:inline-block;
 }
+.badge.soon{color:var(--amber);background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.3)}
+.badge.live{color:var(--green);background:rgba(16,185,129,.12);border-color:rgba(16,185,129,.3)}
 
 /* 404 */
 main.notfound{flex:1;display:flex;align-items:center;justify-content:center;padding:60px 24px;text-align:center}
@@ -326,4 +367,6 @@ main.notfound{flex:1;display:flex;align-items:center;justify-content:center;padd
   .footrow{flex-direction:column;align-items:flex-start}
   .dash-head{flex-direction:column}
   .fc-card{padding:36px 22px}
+  .beta-card{padding:36px 22px}
+  .beta-form .row2{grid-template-columns:1fr}
 }
