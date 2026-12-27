@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<title>Login — PostoQue</title>
-<meta name="description" content="Log in to preview PostoQue.">
+<title>Early sign-ups — PostOQue</title>
 <%- include('partials/head') %>
 </head>
 <body>
@@ -11,15 +10,15 @@
 
   <main class="auth wrap-narrow">
     <div class="auth-card">
-      <a class="back-link" href="/">&larr; Back to home</a>
-      <h2>Welcome back</h2>
-      <p class="sub">Log in to preview the PostoQue feature set.</p>
+      <a class="back-link" href="/">Go to PostOQue</a>
+      <h2>Early sign-ups</h2>
+      <p class="sub">Sign in to download the list from the old landing page.</p>
 
       <% if (error) { %>
         <div class="error-box">That email or password isn't right. Try again.</div>
       <% } %>
 
-      <form action="/login" method="POST" autocomplete="on">
+      <form action="/signups" method="POST" autocomplete="on">
         <div class="field">
           <label for="email">Email</label>
           <input type="email" id="email" name="email" placeholder="you@example.com" required autofocus>
@@ -30,11 +29,6 @@
         </div>
         <button class="btn pri block" type="submit">Log in</button>
       </form>
-
-      <div class="hint-box">
-        <b>Demo access:</b> this is a private preview. If you don't have credentials, email
-        <a href="mailto:zinergeco@gmail.com">zinergeco@gmail.com</a> for access.
-      </div>
     </div>
   </main>
 
