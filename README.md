@@ -1,7 +1,8 @@
 # postoque-site
 
-Public site for postoque.com — landing page, demo login, and an authenticated
-feature-preview dashboard showing the PostoQue module lineup.
+The front door at postoque.com. PostOQue is private, so every address here goes to
+the sign-in page at app.postoque.com. The only page kept is `/signups`, where the
+owner can download the sign-ups from the old landing page.
 
 ## Stack
 
@@ -35,12 +36,10 @@ npm start
 Visit http://localhost:3000. A `data/` directory is created automatically on
 first boot for the local SQLite file.
 
-## Beta signups
+## Old sign-ups
 
-The landing page (`/#beta`) collects email + optional name/company/note into
-the `beta_signups` table. Resubmitting an already-registered email is treated
-as success, not an error. Signed-in demo users can pull the full list as CSV
-from `/admin/beta-signups.csv`.
+The landing page collected email, name, company and a note into `beta_signups`.
+Sign in at `/signups` to download them. Nothing new is collected.
 
 ## better-sqlite3 version pin
 
